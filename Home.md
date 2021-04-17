@@ -10,5 +10,5 @@ Install "Digionline" plugin from "Moromete's repository" \ "Video addons"
 
 Upddate 2021-04-17
 
- To setup addon more easy use Chrome extension:
+ To setup addon more easier use Chrome extension:
 [chrome.cookie.digionline](https://github.com/moromete/chrome.cookie.digionline)
